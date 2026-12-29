@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-30T01:07:32+09:00",
+  "measured_at": "2026-12-30T02:07:48+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -14,7 +14,7 @@
           "title": "물건을 못 버리는 진짜 이유는 아까움이 아닙니다",
           "published_at": "2026-12-26T10:31:45+00:00",
           "published_at_status": "ok",
-          "views": 1245,
+          "views": 1247,
           "likes": 5,
           "format": "shorts",
           "format_status": "ok",
@@ -38,7 +38,7 @@
           "title": "오래된 속옷, 언제 바꿔야 할까? 6개월~1년보다 신호가 먼저",
           "published_at": "2026-12-25T14:45:09+00:00",
           "published_at_status": "ok",
-          "views": 45,
+          "views": 44,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -138,7 +138,7 @@
           "title": "없던 꽃병이 '그날 봤던 것'으로 기억된다면",
           "published_at": "2026-12-26T10:44:01+00:00",
           "published_at_status": "ok",
-          "views": 379,
+          "views": 381,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-30T00:07:11+09:00",
+  "measured_at": "2026-12-30T01:07:32+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -38,7 +38,7 @@
           "title": "오래된 속옷, 언제 바꿔야 할까? 6개월~1년보다 신호가 먼저",
           "published_at": "2026-12-25T14:45:09+00:00",
           "published_at_status": "ok",
-          "views": 44,
+          "views": 45,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",

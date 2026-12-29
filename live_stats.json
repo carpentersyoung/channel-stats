@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-29T22:07:08+09:00",
+  "measured_at": "2026-12-29T23:06:55+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -17,14 +17,9 @@
           "views": 1245,
           "likes": 5,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "ZiJRRHKGrwQ",
@@ -34,14 +29,9 @@
           "views": 313,
           "likes": 3,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "oycNiTlY1oM",
@@ -51,14 +41,9 @@
           "views": 44,
           "likes": 1,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "XK-ELyZwbZ8",
@@ -68,14 +53,9 @@
           "views": 1205,
           "likes": 1,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "-dl_Rv4Hbfs",
@@ -85,14 +65,9 @@
           "views": 888,
           "likes": 5,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         }
       ]
     },
@@ -110,14 +85,9 @@
           "views": 34,
           "likes": 0,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "ODi5iblhvYY",
@@ -127,14 +97,9 @@
           "views": 1202,
           "likes": 2,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "xdoQVDTGb74",
@@ -144,14 +109,9 @@
           "views": 868,
           "likes": 3,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "md1eiBndIBw",
@@ -161,14 +121,9 @@
           "views": 211,
           "likes": 1,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         }
       ]
     },
@@ -186,14 +141,9 @@
           "views": 379,
           "likes": 0,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "Wy3c32nSHKs",
@@ -203,14 +153,9 @@
           "views": 675,
           "likes": 1,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "VBcJNtKZKJk",
@@ -220,14 +165,9 @@
           "views": 1398,
           "likes": 22,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "l1RdTx0F7Ss",
@@ -237,14 +177,9 @@
           "views": 1342,
           "likes": 48,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "NpDaA8ILPns",
@@ -254,14 +189,9 @@
           "views": 1270,
           "likes": 10,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         },
         {
           "video_id": "TtFYqOBeG4M",
@@ -271,14 +201,9 @@
           "views": 1247,
           "likes": 1,
           "format": "shorts",
-          "format_status": "previous_value_retained",
-          "status": "public_metric_unavailable",
-          "note": "Public page request failed (HTTPError). Title is from the public feed; Shorts page title unavailable.",
-          "retained_metrics": [
-            "views",
-            "likes",
-            "format"
-          ]
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
         }
       ]
     },
@@ -495,5 +420,19 @@
         "pub_date": "12.14"
       }
     ]
+  },
+  "collector_diagnostics": {
+    "http_errors": [],
+    "request_counts": {
+      "atom_feed": 5,
+      "channel_page": 5,
+      "shorts_page": 15,
+      "tistory_rss": 5,
+      "tistory_page": 5
+    },
+    "youtube_page_checks_skipped_by_interval": false,
+    "youtube_page_check_interval_minutes": 60,
+    "consecutive_youtube_429_page_cycles": 0,
+    "http_429_throttle_activated_this_cycle": false
   }
 }

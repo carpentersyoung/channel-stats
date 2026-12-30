@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-30T19:11:58+09:00",
+  "measured_at": "2026-12-30T20:12:17+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -9,6 +9,18 @@
       "subscribers": 9,
       "status": "ok",
       "videos": [
+        {
+          "video_id": "2Ev0JO-MlGo",
+          "title": "욕실 수건, 언제 버릴까 — 바꾸는 기준은 색이 아니라 냄새",
+          "published_at": "2026-12-30T10:32:41+00:00",
+          "published_at_status": "ok",
+          "views": 71,
+          "likes": 1,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
         {
           "video_id": "sOrw7hhG0Ik",
           "title": "물건을 못 버리는 진짜 이유는 아까움이 아닙니다",
@@ -78,6 +90,18 @@
       "status": "ok",
       "videos": [
         {
+          "video_id": "-1vSq17JAY8",
+          "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
+          "published_at": "2026-12-30T10:36:13+00:00",
+          "published_at_status": "ok",
+          "views": 8,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
+        {
           "video_id": "DJA8VYnRet0",
           "title": "모르는 자동이체, 끊기 전에 이름부터 확인하세요",
           "published_at": "2026-12-26T04:43:54+00:00",
@@ -94,7 +118,7 @@
           "title": "12월 31일 지나면 차값 오른다 — 하이브리드 100만·전기차 193만",
           "published_at": "2026-12-25T15:46:38+00:00",
           "published_at_status": "ok",
-          "views": 1202,
+          "views": 1203,
           "likes": 2,
           "format": "shorts",
           "format_status": "ok",
@@ -130,9 +154,21 @@
     {
       "handle": "@세상돌아가는꼴tv",
       "topic": "연예·사회 이슈·사건사고",
-      "subscribers": 6,
+      "subscribers": 8,
       "status": "ok",
       "videos": [
+        {
+          "video_id": "2anqupSv_9M",
+          "title": "대학 총회, 왜 지금 다시 열리고 있을까",
+          "published_at": "2026-12-30T10:35:01+00:00",
+          "published_at_status": "ok",
+          "views": 413,
+          "likes": 17,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
         {
           "video_id": "7VLfa359xtU",
           "title": "없던 꽃병이 '그날 봤던 것'으로 기억된다면",
@@ -426,7 +462,7 @@
     "request_counts": {
       "atom_feed": 5,
       "channel_page": 5,
-      "shorts_page": 15,
+      "shorts_page": 18,
       "tistory_rss": 5,
       "tistory_page": 5
     },

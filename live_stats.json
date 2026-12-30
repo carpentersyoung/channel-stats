@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-30T21:12:32+09:00",
+  "measured_at": "2026-12-30T22:12:48+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -14,7 +14,7 @@
           "title": "욕실 수건, 언제 버릴까 — 바꾸는 기준은 색이 아니라 냄새",
           "published_at": "2026-12-30T10:32:41+00:00",
           "published_at_status": "ok",
-          "views": 145,
+          "views": 205,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -162,8 +162,8 @@
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
-          "views": 942,
-          "likes": 36,
+          "views": 1036,
+          "likes": 38,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",

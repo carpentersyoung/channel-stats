@@ -1,6 +1,6 @@
 {
-  "name": "채널·블로그 비교판",
-  "short_name": "성과비교판",
+  "name": "모니터링 앱",
+  "short_name": "모니터링",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0F1115",

@@ -1,6 +1,6 @@
 # channel-stats
 
-채널·블로그 비교판입니다. 유튜브 3채널과 티스토리 5호점의 공개 지표를 한 화면에서 봅니다.
+모니터링 앱입니다. 유튜브 3채널과 티스토리 5호점의 공개 지표를 한 화면에서 봅니다.
 
 - 화면: https://carpentersyoung.github.io/channel-stats/
 - 데이터: `live_stats.json` — 수집 에이전트가 시간마다 새로 커밋합니다.

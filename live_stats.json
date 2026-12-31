@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-31T20:18:28+09:00",
+  "measured_at": "2026-12-31T21:18:54+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -133,9 +133,15 @@
           "views": 68,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "DJA8VYnRet0",
@@ -145,9 +151,15 @@
           "views": 37,
           "likes": 0,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "ODi5iblhvYY",
@@ -157,9 +169,15 @@
           "views": 1206,
           "likes": 2,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "xdoQVDTGb74",
@@ -169,9 +187,15 @@
           "views": 868,
           "likes": 3,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "md1eiBndIBw",
@@ -181,9 +205,15 @@
           "views": 211,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         }
       ]
     },
@@ -199,7 +229,7 @@
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
           "views": 1727,
-          "likes": 48,
+          "likes": 49,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",
@@ -510,6 +540,31 @@
   },
   "collector_diagnostics": {
     "http_errors": [
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
       {
         "domain": "youtube.com",
         "request_type": "shorts_page",

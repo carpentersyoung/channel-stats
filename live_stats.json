@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-31T18:17:48+09:00",
+  "measured_at": "2026-12-31T19:18:02+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -14,7 +14,7 @@
           "title": "욕실 수건, 언제 버릴까 — 바꾸는 기준은 색이 아니라 냄새",
           "published_at": "2026-12-30T10:32:41+00:00",
           "published_at_status": "ok",
-          "views": 979,
+          "views": 972,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -94,7 +94,7 @@
           "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
           "published_at": "2026-12-30T10:36:13+00:00",
           "published_at_status": "ok",
-          "views": 54,
+          "views": 60,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -106,7 +106,7 @@
           "title": "모르는 자동이체, 끊기 전에 이름부터 확인하세요",
           "published_at": "2026-12-26T04:43:54+00:00",
           "published_at_status": "ok",
-          "views": 36,
+          "views": 37,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -118,7 +118,7 @@
           "title": "12월 31일 지나면 차값 오른다 — 하이브리드 100만·전기차 193만",
           "published_at": "2026-12-25T15:46:38+00:00",
           "published_at_status": "ok",
-          "views": 1204,
+          "views": 1206,
           "likes": 2,
           "format": "shorts",
           "format_status": "ok",

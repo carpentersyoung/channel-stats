@@ -25,6 +25,8 @@
   --yt-1: #5B9BFF;
   --yt-2: #F59E0B;
   --yt-3: #34D399;
+  --warn: #FFB547;
+  --warn-bg: rgba(255,181,71,0.14);
   --radius-card: 20px;
   --radius-inner: 12px;
 }
@@ -76,6 +78,20 @@ html, body {
   padding: 2px 9px;
   white-space: nowrap;
 }
+.collection-warning {
+  margin-top: 8px;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid rgba(255,181,71,0.42);
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.collection-warning[hidden] { display: none; }
 .live-dot {
   width: 7px;
   height: 7px;
@@ -453,6 +469,7 @@ html, body {
         <span class="live-dot stale" id="liveDot"></span>
         <span id="measuredAt">마지막 갱신 불러오는 중...</span>
       </div>
+      <div class="collection-warning" id="collectionWarning" role="status" hidden></div>
     </div>
     <button class="refresh-btn" id="refreshBtn" type="button">새로고침</button>
   </header>
@@ -480,8 +497,8 @@ html, body {
   <section id="naverSection"></section>
 
   <div class="section-head">
-    <h2>티스토리 1~5호점</h2>
-    <span>최신순 · 누르면 바로 열려요</span>
+    <h2>티스토리 운영 블로그</h2>
+    <span>RSS 글 기준 · 3호점은 1호점에 통합</span>
   </div>
   <section class="blog-grid" id="blogGrid"></section>
 
@@ -522,6 +539,13 @@ function esc(s) {
   })[c]);
 }
 
+function blogDate(value) {
+  if (!value) return "";
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return String(value);
+  return `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, "0")}`;
+}
+
 let currentData = null;
 let currentFmt = "all";
 let currentSort = "latest";
@@ -534,6 +558,24 @@ function render(data) {
   const at = document.getElementById("measuredAt");
   at.textContent = "마지막 갱신 " + formatTime(data.measured_at).replace(" 기준", "");
   at.classList.add("stamp");
+
+  const diagnostics = data.collector_diagnostics || {};
+  const httpErrors = Array.isArray(diagnostics.http_errors) ? diagnostics.http_errors : [];
+  const unavailableChannels = (data.channels || []).filter(ch => ch.status === "public_feed_unavailable");
+  const retainedMetrics = (data.channels || []).some(ch => (ch.videos || []).some(v =>
+    v.published_at_status === "previous_value_retained" || v.format_status === "previous_value_retained" ||
+    (Array.isArray(v.retained_metrics) && v.retained_metrics.length > 0)));
+  const warning = document.getElementById("collectionWarning");
+  if (httpErrors.length || unavailableChannels.length || retainedMetrics) {
+    const youtubeErrors = httpErrors.filter(e => e.domain === "youtube.com");
+    const codes = [...new Set(youtubeErrors.map(e => e.status_code).filter(Boolean))];
+    warning.textContent = "수집 오류 · 이전 값 표시 중" + (codes.length ? " (YouTube " + codes.join("/") + ")" : "");
+    warning.title = unavailableChannels.length + "개 채널 피드를 확인할 수 없어 저장된 이전 값을 표시합니다.";
+    warning.hidden = false;
+  } else {
+    warning.hidden = true;
+    warning.textContent = "";
+  }
 
   const channels = [...(data.channels || [])].map(ch => {
     const rawVids = [...(ch.videos || [])].map((v, idx) => ({
@@ -644,7 +686,7 @@ function render(data) {
       const nHid = Math.max(0, nb.posts.length - BLOG_DEFAULT_SHOW);
       const nRows = nVis.map(p => `<a class="blog-post-row" href="${esc(p.url || nb.url || "#")}" target="_blank" rel="noopener">
           <span class="blog-post-title">${esc(p.title)}</span>
-          <span class="blog-post-date">${esc(p.pub_date || "")}</span>
+          <span class="blog-post-date">${esc(blogDate(p.pub_date))}</span>
         </a>`).join("");
       const nMore = nHid > 0
         ? `<button type="button" class="more-btn blog-more-btn" data-shop="${nKey}">${nExp ? "접기 ▴" : `더 보기 (+${nHid}편) ▾`}</button>`
@@ -672,11 +714,22 @@ function render(data) {
     }
   }
 
-  const shops = [...(data.tistory_shops || [])].sort((a, b) => a.shop_number - b.shop_number);
+  const latestPostsByShop = new Map();
+  (Array.isArray(data.posts) ? data.posts : []).forEach(p => {
+    const n = Number(p.shop_number);
+    if (n === 3 || !p.title || !p.url || p.status !== "ok") return;
+    if (!latestPostsByShop.has(n)) latestPostsByShop.set(n, []);
+    latestPostsByShop.get(n).push(p);
+  });
+  latestPostsByShop.forEach(items => items.sort((a, b) => new Date(b.pub_date || 0) - new Date(a.pub_date || 0)));
+  const shops = [...(data.tistory_shops || [])]
+    .filter(s => Number(s.shop_number) !== 3)
+    .sort((a, b) => a.shop_number - b.shop_number);
   document.getElementById("blogGrid").innerHTML = shops.map(s => {
     const isOk = s.status === "ok";
     const url = s.url || SHOP_URLS[s.shop_number] || "#";
-    const posts = Array.isArray(s.posts) ? s.posts : [];
+    // `tistory_shops.posts` can lag the collector's current RSS snapshot. Use only the current `posts` feed list.
+    const posts = latestPostsByShop.get(Number(s.shop_number)) || [];
     const key = `shop-${s.shop_number}`;
     const isExp = expandedBlogSet.has(key);
     const visible = isExp ? posts : posts.slice(0, BLOG_DEFAULT_SHOW);
@@ -685,7 +738,7 @@ function render(data) {
     const postRows = visible.length
       ? visible.map(p => `<a class="blog-post-row" href="${esc(p.url || url)}" target="_blank" rel="noopener">
           <span class="blog-post-title">${esc(p.title)}</span>
-          <span class="blog-post-date">${esc(p.pub_date || "")}</span>
+          <span class="blog-post-date">${esc(blogDate(p.pub_date))}</span>
         </a>`).join("")
       : `<div style="font-size:12px;color:var(--faint);padding:4px 2px;">아직 공개 글이 없어요</div>`;
 
@@ -697,7 +750,7 @@ function render(data) {
       <a class="blog-head-link" href="${esc(url)}" target="_blank" rel="noopener">
         <div class="blog-top">
           <span class="blog-num">${esc(s.shop_number)}호점 · ${posts.length}편</span>
-          <span class="status-pill ${isOk ? "status-ok" : "status-wait"}">${isOk ? "정상" : "세션대기"}</span>
+          <span class="status-pill ${isOk ? "status-ok" : "status-wait"}">${isOk ? "RSS" : "세션대기"}</span>
         </div>
         <div class="blog-topic">${esc(s.topic)}</div>
         <div class="blog-nums">

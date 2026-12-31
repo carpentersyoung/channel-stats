@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T02:19:41+09:00",
+  "measured_at": "2027-01-01T03:19:55+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -14,7 +14,7 @@
           "title": "욕실 수건, 언제 버릴까 — 바꾸는 기준은 색이 아니라 냄새",
           "published_at": "2026-12-30T10:32:41+00:00",
           "published_at_status": "ok",
-          "views": 1004,
+          "views": 1006,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -94,7 +94,7 @@
           "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
           "published_at": "2026-12-30T10:36:13+00:00",
           "published_at_status": "ok",
-          "views": 75,
+          "views": 76,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",

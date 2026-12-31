@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2026-12-31T19:18:02+09:00",
+  "measured_at": "2026-12-31T20:18:28+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -17,9 +17,15 @@
           "views": 972,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "sOrw7hhG0Ik",
@@ -29,9 +35,15 @@
           "views": 1250,
           "likes": 5,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "ZiJRRHKGrwQ",
@@ -41,9 +53,15 @@
           "views": 313,
           "likes": 3,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "oycNiTlY1oM",
@@ -53,9 +71,15 @@
           "views": 47,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "XK-ELyZwbZ8",
@@ -65,9 +89,15 @@
           "views": 1205,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "-dl_Rv4Hbfs",
@@ -77,9 +107,15 @@
           "views": 888,
           "likes": 5,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_metric_unavailable",
+          "note": "Public page request failed (HTTP 302). Title is from the public feed; Shorts page title unavailable.",
+          "http_status_code": 302,
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         }
       ]
     },
@@ -94,7 +130,7 @@
           "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
           "published_at": "2026-12-30T10:36:13+00:00",
           "published_at_status": "ok",
-          "views": 60,
+          "views": 68,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -162,7 +198,7 @@
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
-          "views": 1722,
+          "views": 1727,
           "likes": 48,
           "format": "shorts",
           "format_status": "ok",
@@ -473,7 +509,38 @@
     ]
   },
   "collector_diagnostics": {
-    "http_errors": [],
+    "http_errors": [
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "shorts_page",
+        "status_code": 302
+      }
+    ],
     "request_counts": {
       "atom_feed": 5,
       "channel_page": 5,

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T00:19:14+09:00",
+  "measured_at": "2027-01-01T01:19:28+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -94,7 +94,7 @@
           "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
           "published_at": "2026-12-30T10:36:13+00:00",
           "published_at_status": "ok",
-          "views": 68,
+          "views": 75,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",

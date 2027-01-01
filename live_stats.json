@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T13:21:39+09:00",
+  "measured_at": "2027-01-01T14:21:54+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -344,7 +344,7 @@
       "handle": "@따라하며배우는AI",
       "topic": "AI 활용·실전",
       "subscribers": null,
-      "status": "public_feed_unavailable",
+      "status": "public_count_not_shown",
       "videos": []
     }
   ],
@@ -564,11 +564,6 @@
   },
   "collector_diagnostics": {
     "http_errors": [
-      {
-        "domain": "youtube.com",
-        "request_type": "atom_feed",
-        "status_code": 503
-      },
       {
         "domain": "youtube.com",
         "request_type": "atom_feed",

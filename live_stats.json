@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-02T03:29:22+09:00",
+  "measured_at": "2027-01-02T05:29:52+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -94,7 +94,7 @@
           "title": "테슬라 1조 달러인데 주가는 내렸다 — 2026년",
           "published_at": "2027-01-01T09:52:52+00:00",
           "published_at_status": "ok",
-          "views": 27,
+          "views": 127,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -174,7 +174,7 @@
           "title": "대학 총회 10만 명 찬성, 그런데 대표성 (1.25x)",
           "published_at": "2027-01-01T09:52:21+00:00",
           "published_at_status": "ok",
-          "views": 1348,
+          "views": 1349,
           "likes": 64,
           "format": "shorts",
           "format_status": "ok",
@@ -186,7 +186,7 @@
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
-          "views": 1754,
+          "views": 1756,
           "likes": 50,
           "format": "shorts",
           "format_status": "ok",
@@ -513,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-02T03:29:22+09:00",
+    "rss_checked_at": "2027-01-02T05:29:52+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {

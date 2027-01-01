@@ -618,8 +618,15 @@ function render(data) {
           : `https://www.youtube.com/shorts/${encodeURIComponent(v.video_id)}`)
         : "#";
       const badge = `<span class="vid-tag ${isLong ? "long" : ""}">${isLong ? "롱폼" : "쇼츠"}</span>`;
+      const pubDate = (() => {
+        if (!v.published_at) return "";
+        const dt = new Date(v.published_at);
+        if (isNaN(dt.getTime())) return "";
+        const kst = new Date(dt.getTime() + 9 * 3600 * 1000);
+        return `${String(kst.getUTCMonth() + 1).padStart(2, "0")}/${String(kst.getUTCDate()).padStart(2, "0")}`;
+      })();
       return `<a class="vid-row" href="${url}" target="_blank" rel="noopener">
-        <span class="vid-title">${badge}${esc(v.title)}</span>
+        <span class="vid-title">${badge}${esc(v.title)}${pubDate ? `<span style="display:block;font-size:10.5px;color:var(--faint);font-weight:500;margin-top:2px;">게시 ${pubDate}</span>` : ""}</span>
         <span class="vid-nums">
           <div class="vid-views">${fmt(v.views)}</div>
           <div class="vid-likes">좋아요 ${fmt(v.likes)}</div>

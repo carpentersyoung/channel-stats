@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T17:23:15+09:00",
+  "measured_at": "2027-01-01T18:42:14+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -234,7 +234,7 @@
           "title": "청담 영상",
           "published_at": "2026-12-23T14:27:49+00:00",
           "published_at_status": "ok",
-          "views": 1247,
+          "views": 1249,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -331,6 +331,11 @@
       "post_feed_status": "ok",
       "posts": [
         {
+          "title": "서버 없이 승인 버튼 기록하기: Apps Script 웹 앱 POST와 함정 3가지",
+          "url": "https://namikko-ai.tistory.com/2",
+          "pub_date": "Fri, 1 Jan 2027 18:39:00 +0900"
+        },
+        {
           "title": "무료 AI 공지문 실측: 짧은 공지는 한 번이면 충분했다",
           "url": "https://namikko-ai.tistory.com/1",
           "pub_date": "Wed, 30 Dec 2026 11:39:25 +0900"
@@ -353,8 +358,8 @@
       "shop_number": 4,
       "title": "나미꼬의 은퇴 노트",
       "topic": "은퇴·노후",
-      "today_visitors": 1,
-      "total_visitors": 4,
+      "today_visitors": 2,
+      "total_visitors": 5,
       "status": "ok",
       "post_feed_status": "ok",
       "posts": [
@@ -406,9 +411,9 @@
     {
       "shop_number": 2,
       "shop_title": "나미꼬의 AI 실전노트",
-      "title": "무료 AI 공지문 실측: 짧은 공지는 한 번이면 충분했다",
-      "url": "https://namikko-ai.tistory.com/1",
-      "pub_date": "Wed, 30 Dec 2026 11:39:25 +0900",
+      "title": "서버 없이 승인 버튼 기록하기: Apps Script 웹 앱 POST와 함정 3가지",
+      "url": "https://namikko-ai.tistory.com/2",
+      "pub_date": "Fri, 1 Jan 2027 18:39:00 +0900",
       "status": "ok"
     },
     {
@@ -446,31 +451,33 @@
     "note": "학교 PC 통계 연동 전 · RSS 최신 글",
     "posts": [
       {
+        "title": "공짜로 AI 4명 팀 꾸렸습니다 (월 0원 조직도)",
+        "url": "https://blog.naver.com/3yearsold_cafe/224538643368",
+        "pub_date": "Thu, 31 Dec 2026 22:22:11 +0900"
+      },
+      {
         "title": "출조 전날 유선배·물때·윈디 4개 앱 오가다 지쳐서… 출조 통합 앱 '나미꼬 가즈아!' 만들었어요",
         "url": "https://blog.naver.com/3yearsold_cafe/224527160553",
-        "pub_date": "12.22"
+        "pub_date": "Tue, 22 Dec 2026 23:13:52 +0900"
       },
       {
         "title": "영목항 유선배 추적하기 총정리",
         "url": "https://blog.naver.com/3yearsold_cafe/224526875841",
-        "pub_date": "12.22"
+        "pub_date": "Tue, 22 Dec 2026 18:56:45 +0900"
       },
       {
         "title": "100호 봉돌에 1.5m 대를 썼더니… 열기 낚시 초보 실패담",
         "url": "https://blog.naver.com/3yearsold_cafe/224526844752",
-        "pub_date": "12.22"
+        "pub_date": "Tue, 22 Dec 2026 18:25:25 +0900"
       },
       {
         "title": "선박 위치 앱 다섯!! 다음날 어디서 낚시를 할지 찾아보고 갑시다",
         "url": "https://blog.naver.com/3yearsold_cafe/224521655402",
-        "pub_date": "12.18"
-      },
-      {
-        "title": "마검포 거아도 왕낙지, 겨울 배들 모였네요",
-        "url": "https://blog.naver.com/3yearsold_cafe/224515902324",
-        "pub_date": "12.14"
+        "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
-    ]
+    ],
+    "rss_checked_at": "2027-01-01T18:42:14+09:00",
+    "posts_status": "ok"
   },
   "collector_diagnostics": {
     "http_errors": [],
@@ -479,7 +486,8 @@
       "channel_page": 5,
       "shorts_page": 18,
       "tistory_rss": 5,
-      "tistory_page": 5
+      "tistory_page": 5,
+      "public_page": 1
     },
     "youtube_page_checks_skipped_by_interval": false,
     "youtube_page_check_interval_minutes": 60,

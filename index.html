@@ -714,22 +714,14 @@ function render(data) {
     }
   }
 
-  const latestPostsByShop = new Map();
-  (Array.isArray(data.posts) ? data.posts : []).forEach(p => {
-    const n = Number(p.shop_number);
-    if (n === 3 || !p.title || !p.url || p.status !== "ok") return;
-    if (!latestPostsByShop.has(n)) latestPostsByShop.set(n, []);
-    latestPostsByShop.get(n).push(p);
-  });
-  latestPostsByShop.forEach(items => items.sort((a, b) => new Date(b.pub_date || 0) - new Date(a.pub_date || 0)));
   const shops = [...(data.tistory_shops || [])]
     .filter(s => Number(s.shop_number) !== 3)
     .sort((a, b) => a.shop_number - b.shop_number);
   document.getElementById("blogGrid").innerHTML = shops.map(s => {
     const isOk = s.status === "ok";
     const url = s.url || SHOP_URLS[s.shop_number] || "#";
-    // `tistory_shops.posts` can lag the collector's current RSS snapshot. Use only the current `posts` feed list.
-    const posts = latestPostsByShop.get(Number(s.shop_number)) || [];
+    // Full per-shop RSS items drive the count and expansion. The top-level posts list has only one latest row per shop.
+    const posts = Array.isArray(s.posts) ? s.posts : [];
     const key = `shop-${s.shop_number}`;
     const isExp = expandedBlogSet.has(key);
     const visible = isExp ? posts : posts.slice(0, BLOG_DEFAULT_SHOW);

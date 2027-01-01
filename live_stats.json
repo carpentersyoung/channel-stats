@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T23:28:27+09:00",
+  "measured_at": "2027-01-02T00:28:42+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -278,7 +278,7 @@
           "title": "조선 재혼하면 자식이 벌 받았다 — 경국대전의 진짜 벌",
           "published_at": null,
           "published_at_status": "public_timestamp_unavailable",
-          "views": 79,
+          "views": 100,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -362,7 +362,7 @@
       "shop_number": 2,
       "title": "나미꼬의 AI 실전노트",
       "topic": "AI",
-      "today_visitors": 1,
+      "today_visitors": 0,
       "total_visitors": 14,
       "status": "ok",
       "post_feed_status": "ok",
@@ -395,7 +395,7 @@
       "shop_number": 4,
       "title": "나미꼬의 은퇴 노트",
       "topic": "은퇴·노후",
-      "today_visitors": 2,
+      "today_visitors": 0,
       "total_visitors": 5,
       "status": "ok",
       "post_feed_status": "ok",
@@ -513,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-01T23:28:27+09:00",
+    "rss_checked_at": "2027-01-02T00:28:42+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {

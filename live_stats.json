@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T20:24:12+09:00",
+  "measured_at": "2027-01-01T21:24:21+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -106,7 +106,7 @@
           "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
           "published_at": "2026-12-30T10:36:13+00:00",
           "published_at_status": "ok",
-          "views": 84,
+          "views": 87,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -166,7 +166,7 @@
     {
       "handle": "@세상돌아가는꼴tv",
       "topic": "연예·사회 이슈·사건사고",
-      "subscribers": 13,
+      "subscribers": 19,
       "status": "ok",
       "videos": [
         {
@@ -174,8 +174,8 @@
           "title": "대학 총회 10만 명 찬성, 그런데 대표성 (1.25x)",
           "published_at": "2027-01-01T09:52:21+00:00",
           "published_at_status": "ok",
-          "views": 310,
-          "likes": 14,
+          "views": 877,
+          "likes": 60,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",
@@ -186,7 +186,7 @@
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
-          "views": 1747,
+          "views": 1749,
           "likes": 50,
           "format": "shorts",
           "format_status": "ok",
@@ -278,7 +278,7 @@
           "title": "조선 재혼하면 자식이 벌 받았다 — 경국대전의 진짜 벌",
           "published_at": null,
           "published_at_status": "public_timestamp_unavailable",
-          "views": 16,
+          "views": 60,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -513,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-01T20:24:12+09:00",
+    "rss_checked_at": "2027-01-01T21:24:21+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {

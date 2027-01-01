@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T19:24:01+09:00",
+  "measured_at": "2027-01-01T20:24:12+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -166,7 +166,7 @@
     {
       "handle": "@세상돌아가는꼴tv",
       "topic": "연예·사회 이슈·사건사고",
-      "subscribers": 12,
+      "subscribers": 13,
       "status": "ok",
       "videos": [
         {
@@ -174,8 +174,8 @@
           "title": "대학 총회 10만 명 찬성, 그런데 대표성 (1.25x)",
           "published_at": "2027-01-01T09:52:21+00:00",
           "published_at_status": "ok",
-          "views": 214,
-          "likes": 9,
+          "views": 310,
+          "likes": 14,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",
@@ -186,7 +186,7 @@
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
-          "views": 1746,
+          "views": 1747,
           "likes": 50,
           "format": "shorts",
           "format_status": "ok",
@@ -272,7 +272,20 @@
       "topic": "조선 역사·야사",
       "subscribers": null,
       "status": "public_count_not_shown",
-      "videos": []
+      "videos": [
+        {
+          "video_id": "d22NPwnCeGQ",
+          "title": "조선 재혼하면 자식이 벌 받았다 — 경국대전의 진짜 벌",
+          "published_at": null,
+          "published_at_status": "public_timestamp_unavailable",
+          "views": 16,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": "Known video ID fallback used because the Atom feed was empty."
+        }
+      ]
     },
     {
       "handle": "@따라하며배우는AI",
@@ -349,8 +362,8 @@
       "shop_number": 2,
       "title": "나미꼬의 AI 실전노트",
       "topic": "AI",
-      "today_visitors": 0,
-      "total_visitors": 13,
+      "today_visitors": 1,
+      "total_visitors": 14,
       "status": "ok",
       "post_feed_status": "ok",
       "posts": [
@@ -500,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-01T19:24:01+09:00",
+    "rss_checked_at": "2027-01-01T20:24:12+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {
@@ -508,7 +521,7 @@
     "request_counts": {
       "atom_feed": 5,
       "channel_page": 5,
-      "shorts_page": 20,
+      "shorts_page": 21,
       "tistory_rss": 5,
       "tistory_page": 5,
       "public_page": 1

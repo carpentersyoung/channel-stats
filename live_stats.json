@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-02T02:29:08+09:00",
+  "measured_at": "2027-01-02T03:29:22+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -278,7 +278,7 @@
           "title": "조선 재혼하면 자식이 벌 받았다 — 경국대전의 진짜 벌",
           "published_at": null,
           "published_at_status": "public_timestamp_unavailable",
-          "views": 100,
+          "views": 102,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -513,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-02T02:29:08+09:00",
+    "rss_checked_at": "2027-01-02T03:29:22+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {

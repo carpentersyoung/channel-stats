@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T15:22:22+09:00",
+  "measured_at": "2027-01-01T16:22:21+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -210,91 +210,126 @@
       "handle": "@세상돌아가는꼴tv",
       "topic": "연예·사회 이슈·사건사고",
       "subscribers": 11,
-      "status": "ok",
+      "status": "public_feed_unavailable",
       "videos": [
         {
           "video_id": "2anqupSv_9M",
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 1744,
           "likes": 50,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "7VLfa359xtU",
           "title": "없던 꽃병이 '그날 봤던 것'으로 기억된다면",
           "published_at": "2026-12-26T10:44:01+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 381,
           "likes": 0,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "Wy3c32nSHKs",
           "title": "눈도 안 오는데, 왜 제설차가 먼저 나올까요?",
           "published_at": "2026-12-26T04:40:35+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 676,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "VBcJNtKZKJk",
           "title": "최태원→노소영 9,440억, 크리스마스 이브에 전액 완납",
           "published_at": "2026-12-25T19:02:34+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 1398,
           "likes": 22,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "l1RdTx0F7Ss",
           "title": "장나라, 200억 기부하고 내 집 대출은 23년 만에 갚았다",
           "published_at": "2026-12-25T14:19:46+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 1346,
           "likes": 48,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "NpDaA8ILPns",
           "title": "성심당 임신부 프리패스, 연말엔 동반 입장 중단?",
           "published_at": "2026-12-25T09:10:43+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 1270,
           "likes": 10,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         },
         {
           "video_id": "TtFYqOBeG4M",
           "title": "청담 영상",
           "published_at": "2026-12-23T14:27:49+00:00",
-          "published_at_status": "ok",
+          "published_at_status": "previous_value_retained",
           "views": 1247,
           "likes": 1,
           "format": "shorts",
-          "format_status": "ok",
-          "status": "ok",
-          "note": ""
+          "format_status": "previous_value_retained",
+          "status": "public_feed_unavailable",
+          "note": "",
+          "retained_metrics": [
+            "views",
+            "likes",
+            "format"
+          ]
         }
       ]
     },
@@ -302,7 +337,7 @@
       "handle": "@조선야사실록tv",
       "topic": "조선 역사·야사",
       "subscribers": null,
-      "status": "public_count_not_shown",
+      "status": "public_feed_unavailable",
       "videos": []
     },
     {
@@ -543,12 +578,21 @@
         "domain": "youtube.com",
         "request_type": "atom_feed",
         "status_code": 503
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "atom_feed",
+        "status_code": 503
+      },
+      {
+        "domain": "youtube.com",
+        "request_type": "atom_feed",
+        "status_code": 503
       }
     ],
     "request_counts": {
       "atom_feed": 5,
       "channel_page": 5,
-      "shorts_page": 7,
       "tistory_rss": 5,
       "tistory_page": 5
     },

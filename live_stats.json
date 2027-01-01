@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T18:42:14+09:00",
+  "measured_at": "2027-01-01T18:55:31+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -14,7 +14,7 @@
           "title": "욕실 수건, 언제 버릴까 — 바꾸는 기준은 색이 아니라 냄새",
           "published_at": "2026-12-30T10:32:41+00:00",
           "published_at_status": "ok",
-          "views": 1043,
+          "views": 1046,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -90,6 +90,18 @@
       "status": "ok",
       "videos": [
         {
+          "video_id": "1g5VlNenJ-U",
+          "title": "테슬라 1조 달러인데 주가는 내렸다 — 2026년",
+          "published_at": "2027-01-01T09:52:52+00:00",
+          "published_at_status": "ok",
+          "views": 2,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
+        {
           "video_id": "-1vSq17JAY8",
           "title": "자동차세, 1월에 내면 연세액의 4.58%가 깎인다",
           "published_at": "2026-12-30T10:36:13+00:00",
@@ -157,6 +169,18 @@
       "subscribers": 11,
       "status": "ok",
       "videos": [
+        {
+          "video_id": "wkqum2Z1qe8",
+          "title": "대학 총회 10만 명 찬성, 그런데 대표성 (1.25x)",
+          "published_at": "2027-01-01T09:52:21+00:00",
+          "published_at_status": "ok",
+          "views": 0,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
         {
           "video_id": "2anqupSv_9M",
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
@@ -476,7 +500,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-01T18:42:14+09:00",
+    "rss_checked_at": "2027-01-01T18:55:31+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {
@@ -484,7 +508,7 @@
     "request_counts": {
       "atom_feed": 5,
       "channel_page": 5,
-      "shorts_page": 18,
+      "shorts_page": 20,
       "tistory_rss": 5,
       "tistory_page": 5,
       "public_page": 1

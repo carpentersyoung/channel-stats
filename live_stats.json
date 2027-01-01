@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-01T08:21:07+09:00",
+  "measured_at": "2027-01-01T09:21:21+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -38,7 +38,7 @@
           "title": "밤에 화장실 갈 때, 불부터 켜세요",
           "published_at": "2026-12-26T04:47:35+00:00",
           "published_at_status": "ok",
-          "views": 313,
+          "views": 314,
           "likes": 3,
           "format": "shorts",
           "format_status": "ok",
@@ -162,7 +162,7 @@
           "title": "대학 총회, 왜 지금 다시 열리고 있을까",
           "published_at": "2026-12-30T10:35:01+00:00",
           "published_at_status": "ok",
-          "views": 1738,
+          "views": 1739,
           "likes": 49,
           "format": "shorts",
           "format_status": "ok",

@@ -626,7 +626,7 @@ function render(data) {
         return `${String(kst.getUTCMonth() + 1).padStart(2, "0")}/${String(kst.getUTCDate()).padStart(2, "0")}`;
       })();
       return `<a class="vid-row" href="${url}" target="_blank" rel="noopener">
-        <span class="vid-title">${badge}${esc(v.title)}${pubDate ? `<span style="display:block;font-size:10.5px;color:var(--faint);font-weight:500;margin-top:2px;">게시 ${pubDate}</span>` : ""}</span>
+        <span class="vid-title">${badge}${pubDate ? `<span style="display:inline-block;margin-left:5px;margin-right:5px;padding:1px 6px;border-radius:6px;background:rgba(56,189,248,0.16);border:1px solid rgba(56,189,248,0.38);font-size:10.5px;color:#7dd3fc;font-weight:700;vertical-align:middle;">${pubDate}</span>` : ""}${esc(v.title)}</span>
         <span class="vid-nums">
           <div class="vid-views">${fmt(v.views)}</div>
           <div class="vid-likes">좋아요 ${fmt(v.likes)}</div>

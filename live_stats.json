@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-02T18:29:41+09:00",
+  "measured_at": "2027-01-02T19:29:51+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
       "handle": "@justagewell",
       "topic": "은퇴·노후·생활",
-      "subscribers": 9,
+      "subscribers": 10,
       "status": "ok",
       "videos": [
         {
@@ -14,7 +14,7 @@
           "title": "과일 3가지, 익기 전엔 냉장고에 넣지 마세요",
           "published_at": "2027-01-02T07:35:55+00:00",
           "published_at_status": "ok",
-          "views": 127,
+          "views": 257,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -118,7 +118,7 @@
           "title": "테슬라 1조 달러인데 주가는 내렸다 — 2026년",
           "published_at": "2027-01-01T09:52:52+00:00",
           "published_at_status": "ok",
-          "views": 134,
+          "views": 135,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -190,7 +190,7 @@
     {
       "handle": "@세상돌아가는꼴tv",
       "topic": "연예·사회 이슈·사건사고",
-      "subscribers": 24,
+      "subscribers": 30,
       "status": "ok",
       "videos": [
         {
@@ -198,8 +198,8 @@
           "title": "대학 총회, 1월 8일 오후 5시 여의도 2차 총궐기",
           "published_at": "2027-01-02T07:15:50+00:00",
           "published_at_status": "ok",
-          "views": 425,
-          "likes": 54,
+          "views": 890,
+          "likes": 100,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",
@@ -576,7 +576,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-02T18:29:41+09:00",
+    "rss_checked_at": "2027-01-02T19:29:51+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {

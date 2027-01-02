@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-02T19:29:51+09:00",
+  "measured_at": "2027-01-02T20:30:12+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -10,12 +10,24 @@
       "status": "ok",
       "videos": [
         {
+          "video_id": "Oid0lAgl6xo",
+          "title": "50대 이후, 물건을 줄이는 정리 기준",
+          "published_at": "2027-01-02T10:40:38+00:00",
+          "published_at_status": "ok",
+          "views": 0,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
+        {
           "video_id": "-1yBC47TIrU",
           "title": "과일 3가지, 익기 전엔 냉장고에 넣지 마세요",
           "published_at": "2027-01-02T07:35:55+00:00",
           "published_at_status": "ok",
-          "views": 257,
-          "likes": 1,
+          "views": 301,
+          "likes": 2,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",
@@ -102,11 +114,23 @@
       "status": "ok",
       "videos": [
         {
+          "video_id": "mbysvsFrn4A",
+          "title": "연말정산, 12월 31일까지 넣어야 받는 돈",
+          "published_at": "2027-01-02T10:39:33+00:00",
+          "published_at_status": "ok",
+          "views": 0,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
+        {
           "video_id": "CPKyWohOQN8",
           "title": "월급 300만 원, 5년 뒤 통장에 얼마가 남을까",
           "published_at": "2027-01-02T07:14:36+00:00",
           "published_at_status": "ok",
-          "views": 0,
+          "views": 5,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -194,11 +218,23 @@
       "status": "ok",
       "videos": [
         {
+          "video_id": "8dgXhVQicnY",
+          "title": "분리배출, 우유팩은 따로 버려야 합니다",
+          "published_at": "2027-01-02T10:41:45+00:00",
+          "published_at_status": "ok",
+          "views": 1,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
+        {
           "video_id": "N6k1Y98OtCI",
           "title": "대학 총회, 1월 8일 오후 5시 여의도 2차 총궐기",
           "published_at": "2027-01-02T07:15:50+00:00",
           "published_at_status": "ok",
-          "views": 890,
+          "views": 994,
           "likes": 100,
           "format": "shorts",
           "format_status": "ok",
@@ -210,7 +246,7 @@
           "title": "대학 총회 10만 명 찬성, 그런데 대표성 (1.25x)",
           "published_at": "2027-01-01T09:52:21+00:00",
           "published_at_status": "ok",
-          "views": 1356,
+          "views": 1360,
           "likes": 66,
           "format": "shorts",
           "format_status": "ok",
@@ -310,6 +346,18 @@
       "status": "public_count_not_shown",
       "videos": [
         {
+          "video_id": "zkmME60hjLE",
+          "title": "조선은 여자의 얼굴을 어떻게 기록했을까",
+          "published_at": "2027-01-02T10:38:26+00:00",
+          "published_at_status": "ok",
+          "views": 9,
+          "likes": 0,
+          "format": "shorts",
+          "format_status": "ok",
+          "status": "ok",
+          "note": ""
+        },
+        {
           "video_id": "awANKVpbg3U",
           "title": "조선의 연좌, 가족이 함께 벌받은 이유",
           "published_at": "2027-01-02T07:35:13+00:00",
@@ -326,7 +374,7 @@
           "title": "조선 재혼하면 자식이 벌 받았다 — 경국대전의 진짜 벌",
           "published_at": "2027-01-01T09:51:49+00:00",
           "published_at_status": "ok",
-          "views": 102,
+          "views": 103,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -348,8 +396,8 @@
       "shop_number": 1,
       "title": "나미꼬의 실전 노트",
       "topic": "임대·세금·지원금·자동차·생활비",
-      "today_visitors": 0,
-      "total_visitors": 87,
+      "today_visitors": 3,
+      "total_visitors": 90,
       "status": "ok",
       "post_feed_status": "ok",
       "posts": [
@@ -576,14 +624,14 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-02T19:29:51+09:00",
+    "rss_checked_at": "2027-01-02T20:30:12+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {
     "http_errors": [],
     "request_counts": {
       "atom_feed": 5,
-      "shorts_page": 25,
+      "shorts_page": 29,
       "channel_page": 5,
       "tistory_rss": 5,
       "tistory_page": 5,

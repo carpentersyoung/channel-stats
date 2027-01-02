@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-02T09:30:56+09:00",
+  "measured_at": "2027-01-02T10:31:13+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -94,7 +94,7 @@
           "title": "테슬라 1조 달러인데 주가는 내렸다 — 2026년",
           "published_at": "2027-01-01T09:52:52+00:00",
           "published_at_status": "ok",
-          "views": 131,
+          "views": 132,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -210,7 +210,7 @@
           "title": "눈도 안 오는데, 왜 제설차가 먼저 나올까요?",
           "published_at": "2026-12-26T04:40:35+00:00",
           "published_at_status": "ok",
-          "views": 676,
+          "views": 678,
           "likes": 1,
           "format": "shorts",
           "format_status": "ok",
@@ -276,14 +276,14 @@
         {
           "video_id": "d22NPwnCeGQ",
           "title": "조선 재혼하면 자식이 벌 받았다 — 경국대전의 진짜 벌",
-          "published_at": null,
-          "published_at_status": "public_timestamp_unavailable",
+          "published_at": "2027-01-01T09:51:49+00:00",
+          "published_at_status": "ok",
           "views": 102,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
           "status": "ok",
-          "note": "Known video ID fallback used because the Atom feed was empty."
+          "note": ""
         }
       ]
     },
@@ -513,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-02T09:30:56+09:00",
+    "rss_checked_at": "2027-01-02T10:31:13+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {

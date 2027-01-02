@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "measured_at": "2027-01-02T08:30:38+09:00",
+  "measured_at": "2027-01-02T09:30:56+09:00",
   "timezone": "Asia/Seoul",
   "channels": [
     {
@@ -94,7 +94,7 @@
           "title": "테슬라 1조 달러인데 주가는 내렸다 — 2026년",
           "published_at": "2027-01-01T09:52:52+00:00",
           "published_at_status": "ok",
-          "views": 129,
+          "views": 131,
           "likes": 0,
           "format": "shorts",
           "format_status": "ok",
@@ -513,7 +513,7 @@
         "pub_date": "Fri, 18 Dec 2026 14:42:45 +0900"
       }
     ],
-    "rss_checked_at": "2027-01-02T08:30:38+09:00",
+    "rss_checked_at": "2027-01-02T09:30:56+09:00",
     "posts_status": "ok"
   },
   "collector_diagnostics": {
